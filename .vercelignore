@@ -1,0 +1,7 @@
+packaging/
+release/
+dist/
+site-dist/
+tests/
+*.exe
+*.nupkg
