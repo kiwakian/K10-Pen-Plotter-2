@@ -14,7 +14,7 @@ The page blocks network connections and form submissions with a Content Security
 
 Place your logo at `public/logo.png`. The website uses it in the header and as the browser tab icon. A square PNG works best. If it is absent, the header keeps the existing K10 mark.
 
-Run `node scripts/build-site.js` to produce the allowlisted `site-dist` folder. Deploy that folder to any static host. The included `vercel.json` builds it and applies security headers on Vercel. No server functions are required.
+Run `npm ci` followed by `npm run build` to produce the `site-dist` folder. Deploy that folder to any static host. The included `vercel.json` uses Vite and applies security headers on Vercel. No server functions are required.
 
 To exercise the built site and its headers locally, run `$env:K10_TEST_SITE='1'; node tests/browser-smoke.js` in PowerShell. The test checks for unexpected external requests during import, conversion and export.
 
